@@ -1,0 +1,353 @@
+.about-me {
+  text-align: center;
+  font-size: 50px;
+  position: relative;
+  top: 90px;
+}
+.abouts {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: stretch; /*makes the boxes stretch to the same height.*/
+  text-align: center;
+  gap: 20px;
+   max-width: 70%;
+}
+.abt-profile-pic {
+width: clamp(200px, 12vw, 10px);
+
+   height: auto; /*So the image keeps its original aspect ratio*/
+  display: block; 
+  object-fit: contain; /*"Fit the entire image inside the box without cutting any part of it off."*/
+
+}
+.about-sec {
+  
+  position: relative;
+  bottom: -100px;
+
+  width: 1500px;
+  max-width: 90%;/*The element is allowed to be at most 90% of the width of its parent. if width = 1000 the box can use 90% of thstat*/
+
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: stretch; /*makes the boxes stretch to the same height.*/
+  text-align: center;
+  gap: 20px;
+}
+.my-discription {
+  border: 1px black solid;
+  width: 570px;
+  height: 300px;
+}
+.completed {
+  border: 1px black solid;
+  width: 570px;
+   height: 300px;
+ 
+}
+.skills {
+ font-size: 10px;
+  display: flex;
+  gap: 15%;
+  text-align: center;  
+}
+.skills-title {
+  position: relative;
+  top: 0px;
+}
+
+.skill-name {
+  display: flex;
+  gap: 5%;
+  font-size: 20px;
+  font-weight: 200;
+
+
+}
+.level {
+  font-size: 8px;
+  font-weight:bold;
+  position: relative;
+  top: 0px;
+}
+.bout {
+  position: relative;
+  top: 10px;
+}
+.abt-title {
+  position: relative;
+  top: 0px;
+}
+
+@media (max-width :1200px)
+
+{
+.skills {
+ font-size: 13px;
+  display: flex;
+  gap: 10%;
+  text-align: center;
+}
+.skill-name {
+  display: flex;
+  gap: 5%;
+  font-size: 15px;
+  font-weight: 200;
+
+}
+.level {
+  font-size: 7px;
+  font-weight:bold;
+}
+.bout {
+  font-size: 12px;
+
+}
+.about-me {
+  text-align: center;
+  font-size: 40px;
+  position: relative;
+  top: 90px;
+}
+
+}
+@media (max-width :950px)
+
+{
+.skills {
+ font-size: 13px;
+  display: flex;
+  gap: 8%;
+  text-align: center;
+}
+.skill-name {
+  display: flex;
+  gap: 5%;
+  font-size: 13px;
+  font-weight: 200;
+
+}
+.level {
+  font-size: 6px;
+  font-weight:bold;
+}
+
+
+
+}
+
+@media (max-width :900px)
+
+{
+  .bout {
+    position: relative;
+    font-size: 10px;
+  }
+.skills {
+ font-size: 10px;
+  display: flex;
+  gap: 5%;
+  text-align: center;
+  position: relative;
+  right: 20px
+}
+.skill-name {
+  display: flex;
+  gap: 5%;
+  font-size: 13px;
+  font-weight: 200;
+
+}
+.level {
+  font-size: 6px;
+  font-weight:bold;
+}
+.my-discription {
+  border: 1px black solid;
+  width: 570px;
+  height: 230px;
+}
+.completed {
+  border: 1px black solid;
+  width: 570px;
+   height: 230px;
+   position: relative;
+   
+ 
+}
+
+
+}
+@media (max-width :800px)
+
+{
+  h2 {
+    font-size: 17px;
+  }
+.skills {
+ font-size: 10px;
+  display: flex;
+  gap: 1%;
+ position: relative;
+ right: 10px;
+}
+.skill-name {
+  display: flex;
+  gap: 5%;
+  font-size: 9px;
+  font-weight: 200;
+
+}
+.level {
+  font-size: 6px;
+  font-weight:bold;
+}
+.bout {
+  font-size: 9px;
+}
+
+.my-discription {
+  border: 1px black solid;
+  width: 570px;
+  height: 230px;
+}
+.completed {
+  border: 1px black solid;
+  width: 570px;
+   height: 230px;
+ 
+}
+}
+@media (max-width :600px) 
+{
+
+  h2 {
+    font-size: 14px;
+  }
+  .about-sec {
+    position: relative;
+    right: 60px;
+  }
+.skills {
+ font-size: 10px;
+  display: flex;
+  gap: 1%;
+ position: relative;
+ right: 10px;
+ bottom: 10px;
+}
+.abouts {
+  position: relative;
+  display: table-column;
+  max-width: 20%;
+}
+.expert-skills {
+  position: relative;
+  bottom: 10px;
+}
+.skill-name {
+  display: flex;
+  gap: 5%;
+  font-size: 9px;
+  font-weight: 200;
+
+}
+.level {
+  font-size: 6px;
+  font-weight:bold;
+}
+.bout {
+  font-size: 7px;
+  position: relative;
+  top: -9px;
+}
+
+.my-discription {
+  border: 1px black solid;
+  width: 200px;
+  height: 150px;
+}
+.completed {
+  border: 1px black solid;
+  width: 200px;
+   height: 150px;
+   position: relative;
+   top: 10px;
+ 
+}
+
+  
+}
+@media (max-width :500px) {
+.abt-profile-pic {
+width: clamp(150px, 12vw, 10px);
+
+   height: auto; /*So the image keeps its original aspect ratio*/
+  display: block; 
+  object-fit: contain; /*"Fit the entire image inside the box without cutting any part of it off."*/
+
+}}
+@media (max-width :400px) 
+{
+  .about-me {
+    position: relative;
+    bottom: 30px;
+    font-size: 5px;
+  }
+
+  h2 {
+    font-size: 14px;
+  }
+  .about-sec {
+    position: relative;
+    right: 60px;
+  }
+.skills {
+ font-size: 10px;
+  display: flex;
+  gap: 1%;
+ position: relative;
+ right: 30px;
+ bottom: 10px;
+}
+.abouts {
+  position: relative;
+  display: table-column;
+  max-width: 20%;
+}
+.skill-name {
+  display: flex;
+  gap: 3%;
+  font-size: 9px;
+  font-weight: 200;
+
+}
+.level {
+  font-size: 6px;
+  font-weight:bold;
+}
+.bout {
+  font-size: 6px;
+  position: relative;
+  top: -10px;
+}
+
+.my-discription {
+  border: 1px black solid;
+  width: 180px;
+  height: 130px;
+}
+.completed {
+  border: 1px black solid;
+  width: 180px;
+   height: 150px;
+   position: relative;
+   top: 10px;
+ 
+}
+
+  
+}

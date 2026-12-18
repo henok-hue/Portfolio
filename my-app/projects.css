@@ -1,0 +1,1937 @@
+
+* {
+  box-sizing: border-box;
+}
+p {
+  position: relative;
+  bottom: 80px;
+}
+.proj-sec {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 80px 30px;
+  overflow: hidden;
+  height: 1000px;
+  position: relative;
+  top: 270px;
+}
+.jus {
+  position: relative;
+  left: -1000px;
+}
+.jr {
+  position: relative;
+  right: 400px;
+}
+.pro {
+  text-align: center;
+  font-size: clamp(40px, 5vw, 70px);
+  margin: 0 0 60px;
+}
+
+.slides {
+  position: relative;
+  display: flex;
+  top: 80px;
+  justify-content: center;
+right: 660px;
+  
+}
+.front {
+  position: relative;
+  left: 300px;
+}
+.ui {
+  position: relative;
+  left: 1400px;
+}
+/* =========================
+   PROJECT SLIDER
+========================= */
+
+.type-proj {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+ 
+}
+
+.ji {
+  width: 200%;
+  display: flex;
+  transition: transform 1s ease-in-out;
+}
+
+.proj-boxes {
+  width: 50%;
+  flex: 0 0 50%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+/* Each group of two projects */
+
+.j,
+.ju,
+.jk {
+  display: contents;
+}
+
+/* =========================
+   PROJECT CARD
+========================= */
+
+
+.house,
+.tasty,
+.quiz {
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+
+}
+.to-do {
+  position: relative;
+  left: 15px;
+}
+
+.house {
+  position: relative;
+  left: 16px;
+}
+.tasty {
+  position: relative;
+  left: -20px;
+  top: 40px;
+}
+.quiz {
+  position: relative;
+  left: -18px;
+ 
+  bottom: 0px;
+}
+.qua {
+  position: relative;
+  left: -115px;
+  bottom: 80px;
+}
+/* Laptop */
+.ary{
+  position: relative;
+  left: -115px;
+  bottom: 80px;
+}
+.lux {
+  position: relative;
+  left: -100px;
+  bottom: 40px;
+}
+.edu {
+  position: relative;
+  left: -98px;
+  bottom: 80px;
+}
+.proj1 {
+  width: 450px;
+  height: 450px;
+
+}
+
+/* Screenshot container */
+
+.td-pics,
+.house-pics,
+.taste-pics,
+.q-pic {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -32%);
+  width: 58%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+/* Main screenshot */
+
+.note {
+  width: 300px;
+  height: 190px;
+
+position: relative;
+left: 70px;
+bottom: 40px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noe {
+  width: 300px;
+  height: 190px;
+
+position: relative;
+left: 70px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.notes {
+  width: 300px;
+  height: 190px;
+
+position: relative;
+left: 700px;
+bottom: 80px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noes {
+  width: 300px;
+  height: 190px;
+
+position: relative;
+left: 700px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+/* Small screenshot */
+
+.note-min {
+border: black solid 3px;
+width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 2px;
+ left: -300px;
+ top: 60px;
+}
+.noe-min {
+ width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 5px;
+ left: -300px;
+ top: 340px;
+ border: black solid 3px;
+}
+.notes-min {
+  width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 2px;
+left: 720px;
+   border: black solid 3px;
+   top: 20px;
+}
+.noes-min {
+  width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 2px;
+ left: 720px;
+ top: 340px;
+   border: black solid 3px;
+}
+/* Third small screenshot */
+
+.note-minn {
+  width: 5%;
+  height: auto;
+  aspect-ratio: 0.15 / 1;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-left: 2px;
+}
+
+/* =========================
+   SLIDER BUTTONS
+========================= */
+
+.proj-btns {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+ bottom: 100px;
+  position: relative;
+}
+
+.front-end,
+.ui-ux {
+  background-color: rgb(31, 31, 31);
+  color: rgb(224, 224, 224);
+  font-size: 15px;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.front-end:hover,
+.ui-ux:hover {
+  transform: scale(1.05);
+}
+
+
+/* =========================
+   TABLET
+========================= */
+@media (max-width: 1100px) {
+.slides {
+  position: relative;
+  display: flex;
+  top: 80px;
+  align-items: center;
+  
+}
+.front {
+  position: relative;
+  left: 300px;
+}
+.ui {
+  position: relative;
+  left: 1400px;
+}
+.jr {
+position: relative;
+left: -400px;
+}
+.jus {
+position: relative;
+right: 100px;
+top: 0px;
+}
+}
+@media (max-width: 1000px) {
+.slides {
+  position: relative;
+  display: flex;
+  top: 80px;
+  align-items: center;
+  
+}
+.front {
+  position: relative;
+  left: 300px;
+}
+.ui {
+  position: relative;
+  left: 1400px;
+}
+.jr {
+position: relative;
+left: -400px;
+}
+.jus {
+position: relative;
+right: 100px;
+top: 0px;
+}
+}
+@media (max-width: 900px) {
+.slides {
+  position: relative;
+  display: flex;
+  top: 80px;
+  align-items: center;
+  
+}
+.front {
+  position: relative;
+  left: 300px;
+}
+.ui {
+  position: relative;
+  left: 1400px;
+}
+.jr {
+position: relative;
+left: -400px;
+}
+.jus {
+position: relative;
+right: 130px;
+top: 0px;
+}
+.note {
+  width: 230px;
+  height: 180px;
+
+position: relative;
+left: 70px;
+bottom: 40px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noe {
+  width: 230px;
+  height: 180px;
+
+position: relative;
+left: 70px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.notes {
+  width: 230px;
+  height: 180px;
+
+position: relative;
+left: 700px;
+bottom: 80px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noes {
+  width: 230px;
+  height: 190px;
+
+position: relative;
+left: 700px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+/* Small screenshot */
+
+.note-min {
+border: black solid 3px;
+width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 2px;
+ left: -230px;
+ top: 50px;
+}
+.noe-min {
+ width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 5px;
+ left: -230px;
+ top: 330px;
+ border: black solid 3px;
+}
+.notes-min {
+  width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 2px;
+left: 720px;
+   border: black solid 3px;
+   top:10px;
+}
+.noes-min {
+  width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 2px;
+ left: 720px;
+ top: 340px;
+   border: black solid 3px;
+}
+/* Third small screenshot */
+
+.note-minn {
+  width: 5%;
+  height: auto;
+  aspect-ratio: 0.15 / 1;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-left: 2px;
+}
+}
+@media (max-width: 800px) {
+.front {
+  position: relative;
+  left: 300px;
+}
+.ui {
+  position: relative;
+  left: 1400px;
+}
+.jr {
+position: relative;
+left: -400px;
+}
+.jus {
+position: relative;
+right: 170px;
+top: 0px;
+} 
+
+  
+}
+
+/* =========================
+   SMALL TABLET
+========================= */
+
+@media (max-width: 700px) {
+.slides {
+  position: relative;
+  display: flex;
+  top: 30px;
+  align-items: center;
+  
+}
+.house {
+  position: relative;
+  left: 16px;
+  bottom: 30px;
+}
+.tasty {
+  position: relative;
+  left: -20px;
+  top: 40px;
+}
+.quiz {
+  position: relative;
+  left: -18px;
+ 
+  bottom: 30px;
+}
+  .front {
+  position: relative;
+  left: 300px;
+}
+.ui {
+  position: relative;
+  left: 1400px;
+  top: 50px;
+}
+.jr {
+position: relative;
+left: -400px;
+}
+.jus {
+position: relative;
+right: 190px;
+top: 0px;
+} 
+  .note {
+  width: 200px;
+  height: 170px;
+
+position: relative;
+left: 70px;
+bottom: 40px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noe {
+  width: 200px;
+  height: 170px;
+
+position: relative;
+left: 70px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.notes {
+  width: 200px;
+  height: 170px;
+
+position: relative;
+left: 700px;
+bottom: 80px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noes {
+  width: 200px;
+  height: 180px;
+
+position: relative;
+left: 700px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+/* Small screenshot */
+
+.note-min {
+border: black solid 3px;
+width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 2px;
+ left: -190px;
+ top: 50px;
+}
+.noe-min {
+ width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 5px;
+ left: -190px;
+ top: 330px;
+ border: black solid 3px;
+}
+.notes-min {
+  width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 2px;
+left: 720px;
+   border: black solid 3px;
+   top:10px;
+}
+.noes-min {
+  width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 2px;
+ left: 720px;
+ top: 340px;
+   border: black solid 3px;
+}
+/* Third small screenshot */
+
+.note-minn {
+  width: 5%;
+  height: auto;
+  aspect-ratio: 0.15 / 1;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-left: 2px;
+}
+}
+
+@media (max-width: 600px) {
+.jr {
+position: relative;
+left: -400px;
+}
+.jus {
+position: relative;
+right: 220px;
+top: 0px;
+} 
+ .note {
+  width: 180px;
+  height: 160px;
+
+position: relative;
+left: 70px;
+bottom: 40px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noe {
+  width: 180px;
+  height: 160px;
+
+position: relative;
+left: 70px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.notes {
+  width: 180px;
+  height: 160px;
+
+position: relative;
+left: 700px;
+bottom: 80px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noes {
+  width: 180px;
+  height: 160px;
+
+position: relative;
+left: 700px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+/* Small screenshot */
+
+.note-min {
+border: black solid 3px;
+width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 2px;
+ left: -160px;
+ top: 40px;
+}
+.noe-min {
+ width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 5px;
+ left: -160px;
+ top: 320px;
+ border: black solid 3px;
+}
+.notes-min {
+  width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 2px;
+left: 710px;
+   border: black solid 3px;
+   top:0px;
+}
+.noes-min {
+  width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 2px;
+ left: 710px;
+ top: 320px;
+   border: black solid 3px;
+}
+/* Third small screenshot */
+
+.note-minn {
+  width: 5%;
+  height: auto;
+  aspect-ratio: 0.15 / 1;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-left: 2px;
+}
+.front-end,
+.ui-ux {
+  background-color: rgb(31, 31, 31);
+  color: rgb(224, 224, 224);
+  font-size: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  position: relative;
+  bottom: 20px;
+}
+}
+/* =========================
+   PHONE
+========================= */
+
+@media (max-width: 500px) {
+
+.proj-sec {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 80px 30px;
+  overflow: hidden;
+  height: 1000px;
+  position: relative;
+  top: 240px;
+  right: 10px;
+}
+.slides {
+  position: relative;
+  top: -10px;
+}
+.jr {
+position: relative;
+left: -400px;
+}
+.jus {
+position: relative;
+right: 240px;
+top: 0px;
+} 
+ .note {
+  width: 130px;
+  height: 110px;
+
+position: relative;
+left: 90px;
+bottom: 40px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noe {
+  width: 130px;
+  height: 110px;
+
+position: relative;
+left: 90px;
+bottom: -170px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.notes {
+  width: 130px;
+  height: 110px;
+
+position: relative;
+left: 690px;
+bottom: 80px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noes {
+  width: 130px;
+  height: 110px;
+
+position: relative;
+left: 690px;
+bottom: -170px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+/* Small screenshot */
+
+.note-min {
+border: black solid 3px;
+width: 30px;
+  height: 70px;
+position: relative;
+  border-radius: 2px;
+ left: -80px;
+ top: 0px;
+}
+.noe-min {
+ width: 30px;
+  height: 70px;
+position: relative;
+  border-radius: 5px;
+ left: -80px;
+ top: 210px;
+ border: black solid 3px;
+}
+.notes-min {
+  width: 30px;
+  height: 70px;
+position: relative;
+  border-radius: 2px;
+left: 700px;
+   border: black solid 3px;
+   top: -40px;
+}
+.noes-min {
+  width: 30px;
+  height: 70px;
+position: relative;
+  border-radius: 2px;
+ left: 700px;
+ top: 210px;
+   border: black solid 3px;
+}
+/* Third small screenshot */
+
+.note-minn {
+  width: 5%;
+  height: auto;
+  aspect-ratio: 0.15 / 1;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-left: 2px;
+}
+.front-end,
+.ui-ux {
+  background-color: rgb(31, 31, 31);
+  color: rgb(224, 224, 224);
+  font-size: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  position: relative;
+  bottom: 20px;
+}
+}
+
+@media (max-width: 400px) {
+
+.proj-sec {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 80px 30px;
+  overflow: hidden;
+  height: 1000px;
+  position: relative;
+  top: 250px;
+  right: 10px;
+}
+
+.jr {
+position: relative;
+left: -400px;
+}
+.jus {
+position: relative;
+right: 240px;
+top: 0px;
+} 
+ .note {
+  width: 120px;
+  height: 90px;
+
+position: relative;
+left: 90px;
+bottom: 40px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noe {
+  width: 120px;
+  height: 90px;
+
+position: relative;
+left: 90px;
+bottom: -170px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.notes {
+  width: 120px;
+  height: 90px;
+
+position: relative;
+left: 690px;
+bottom: 80px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noes {
+  width: 120px;
+  height: 90px;
+
+position: relative;
+left: 690px;
+bottom: -170px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+/* Small screenshot */
+
+.note-min {
+border: black solid 3px;
+width: 25px;
+  height: 60px;
+position: relative;
+  border-radius: 5px;
+ left: -65px;
+ top: -10px;
+}
+.noe-min {
+ width: 25px;
+  height: 60px;
+position: relative;
+  border-radius: 5px;
+ left: -65px;
+ top: 200px;
+ border: black solid 3px;
+}
+.notes-min {
+  width: 25px;
+  height: 60px;
+position: relative;
+  border-radius: 5px;
+left: 700px;
+   border: black solid 3px;
+   top: -50px;
+}
+.noes-min {
+  width: 25px;
+  height: 60px;
+position: relative;
+  border-radius: 2px;
+ left: 700px;
+ top: 200px;
+   border: black solid 3px;
+}
+/* Third small screenshot */
+
+.note-minn {
+  width: 5%;
+  height: auto;
+  aspect-ratio: 0.15 / 1;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-left: 2px;
+}
+.front-end,
+.ui-ux {
+  background-color: rgb(31, 31, 31);
+  color: rgb(224, 224, 224);
+  font-size: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  position: relative;
+  bottom: 20px;
+}
+}
+
+
+{/*
+* {
+  box-sizing: border-box;
+}
+p {
+  position: relative;
+  bottom: 80px;
+}
+.proj-sec {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 80px 30px;
+  overflow: hidden;
+  height: 1000px;
+  position: relative;
+  top: 270px;
+}
+
+.pro {
+  text-align: center;
+  font-size: clamp(40px, 5vw, 70px);
+  margin: 0 0 60px;
+}
+
+.slides {
+  position: relative;
+  display: flex;
+  top: 80px;
+  justify-content: center;
+right: 660px;
+  
+}
+.front {
+  position: relative;
+  left: 300px;
+}
+.ui {
+  position: relative;
+  left: 1400px;
+}
+
+
+.type-proj {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+ 
+}
+
+.ji {
+  width: 200%;
+  display: flex;
+  transition: transform 1s ease-in-out;
+}
+
+.proj-boxes {
+  width: 50%;
+  flex: 0 0 50%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+
+
+.j,
+.ju,
+.jk {
+  display: contents;
+}
+
+
+
+
+.house,
+.tasty,
+.quiz {
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+
+}
+.to-do {
+  position: relative;
+  left: 15px;
+}
+
+.house {
+  position: relative;
+  left: 16px;
+}
+.tasty {
+  position: relative;
+  left: -20px;
+  top: 40px;
+}
+.quiz {
+  position: relative;
+  left: -18px;
+ 
+  bottom: 0px;
+}
+.qua {
+  position: relative;
+  left: -115px;
+  bottom: 80px;
+}
+
+.ary{
+  position: relative;
+  left: -115px;
+  bottom: 80px;
+}
+.lux {
+  position: relative;
+  left: -100px;
+  bottom: 40px;
+}
+.edu {
+  position: relative;
+  left: -98px;
+  bottom: 80px;
+}
+.proj1 {
+  width: 450px;
+  height: 450px;
+
+}
+
+
+
+.td-pics,
+.house-pics,
+.taste-pics,
+.q-pic {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -32%);
+  width: 58%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+
+.note {
+  width: 300px;
+  height: 190px;
+
+position: relative;
+left: 70px;
+bottom: 40px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noe {
+  width: 300px;
+  height: 190px;
+
+position: relative;
+left: 70px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.notes {
+  width: 300px;
+  height: 190px;
+
+position: relative;
+left: 700px;
+bottom: 80px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noes {
+  width: 300px;
+  height: 190px;
+
+position: relative;
+left: 700px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+
+
+.note-min {
+border: black solid 3px;
+width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 2px;
+ left: -300px;
+ top: 60px;
+}
+.noe-min {
+ width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 5px;
+ left: -300px;
+ top: 340px;
+ border: black solid 3px;
+}
+.notes-min {
+  width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 2px;
+left: 720px;
+   border: black solid 3px;
+   top: 20px;
+}
+.noes-min {
+  width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 2px;
+ left: 720px;
+ top: 340px;
+   border: black solid 3px;
+}
+
+
+.note-minn {
+  width: 5%;
+  height: auto;
+  aspect-ratio: 0.15 / 1;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-left: 2px;
+}
+
+
+
+.proj-btns {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+ bottom: 100px;
+  position: relative;
+}
+
+.front-end,
+.ui-ux {
+  background-color: rgb(31, 31, 31);
+  color: rgb(224, 224, 224);
+  font-size: 15px;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.front-end:hover,
+.ui-ux:hover {
+  transform: scale(1.05);
+}
+
+
+
+@media (max-width: 1100px) {
+.slides {
+  position: relative;
+  display: flex;
+  top: 80px;
+  align-items: center;
+  
+}
+.front {
+  position: relative;
+  left: 300px;
+}
+.ui {
+  position: relative;
+  left: 1400px;
+}
+.jr {
+position: relative;
+left: 100px;
+}
+.jus {
+position: relative;
+right: 100px;
+top: 0px;
+}
+}
+@media (max-width: 1000px) {
+.slides {
+  position: relative;
+  display: flex;
+  top: 80px;
+  align-items: center;
+  
+}
+.front {
+  position: relative;
+  left: 300px;
+}
+.ui {
+  position: relative;
+  left: 1400px;
+}
+.jr {
+position: relative;
+left: 170px;
+}
+.jus {
+position: relative;
+right: 100px;
+top: 0px;
+}
+}
+@media (max-width: 900px) {
+.slides {
+  position: relative;
+  display: flex;
+  top: 80px;
+  align-items: center;
+  
+}
+.front {
+  position: relative;
+  left: 300px;
+}
+.ui {
+  position: relative;
+  left: 1400px;
+}
+.jr {
+position: relative;
+left: 170px;
+}
+.jus {
+position: relative;
+right: 130px;
+top: 0px;
+}
+.note {
+  width: 230px;
+  height: 180px;
+
+position: relative;
+left: 70px;
+bottom: 40px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noe {
+  width: 230px;
+  height: 180px;
+
+position: relative;
+left: 70px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.notes {
+  width: 230px;
+  height: 180px;
+
+position: relative;
+left: 700px;
+bottom: 80px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noes {
+  width: 230px;
+  height: 190px;
+
+position: relative;
+left: 700px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+
+
+.note-min {
+border: black solid 3px;
+width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 2px;
+ left: -230px;
+ top: 50px;
+}
+.noe-min {
+ width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 5px;
+ left: -230px;
+ top: 330px;
+ border: black solid 3px;
+}
+.notes-min {
+  width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 2px;
+left: 720px;
+   border: black solid 3px;
+   top:10px;
+}
+.noes-min {
+  width: 50px;
+  height: 90px;
+position: relative;
+  border-radius: 2px;
+ left: 720px;
+ top: 340px;
+   border: black solid 3px;
+}
+
+
+.note-minn {
+  width: 5%;
+  height: auto;
+  aspect-ratio: 0.15 / 1;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-left: 2px;
+}
+}
+@media (max-width: 800px) {
+.front {
+  position: relative;
+  left: 300px;
+}
+.ui {
+  position: relative;
+  left: 1400px;
+}
+.jr {
+position: relative;
+left: 170px;
+}
+.jus {
+position: relative;
+right: 170px;
+top: 0px;
+} 
+
+  
+}
+
+
+
+@media (max-width: 700px) {
+.slides {
+  position: relative;
+  display: flex;
+  top: 30px;
+  align-items: center;
+  
+}
+.house {
+  position: relative;
+  left: 16px;
+  bottom: 30px;
+}
+.tasty {
+  position: relative;
+  left: -20px;
+  top: 40px;
+}
+.quiz {
+  position: relative;
+  left: -18px;
+ 
+  bottom: 30px;
+}
+  .front {
+  position: relative;
+  left: 300px;
+}
+.ui {
+  position: relative;
+  left: 1400px;
+  top: 50px;
+}
+.jr {
+position: relative;
+left: 190px;
+}
+.jus {
+position: relative;
+right: 190px;
+top: 0px;
+} 
+  .note {
+  width: 200px;
+  height: 170px;
+
+position: relative;
+left: 70px;
+bottom: 40px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noe {
+  width: 200px;
+  height: 170px;
+
+position: relative;
+left: 70px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.notes {
+  width: 200px;
+  height: 170px;
+
+position: relative;
+left: 700px;
+bottom: 80px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noes {
+  width: 200px;
+  height: 180px;
+
+position: relative;
+left: 700px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+
+.note-min {
+border: black solid 3px;
+width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 2px;
+ left: -190px;
+ top: 50px;
+}
+.noe-min {
+ width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 5px;
+ left: -190px;
+ top: 330px;
+ border: black solid 3px;
+}
+.notes-min {
+  width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 2px;
+left: 720px;
+   border: black solid 3px;
+   top:10px;
+}
+.noes-min {
+  width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 2px;
+ left: 720px;
+ top: 340px;
+   border: black solid 3px;
+}
+
+
+.note-minn {
+  width: 5%;
+  height: auto;
+  aspect-ratio: 0.15 / 1;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-left: 2px;
+}
+}
+
+@media (max-width: 600px) {
+.jr {
+position: relative;
+left: 220px;
+}
+.jus {
+position: relative;
+right: 220px;
+top: 0px;
+} 
+ .note {
+  width: 180px;
+  height: 160px;
+
+position: relative;
+left: 70px;
+bottom: 40px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noe {
+  width: 180px;
+  height: 160px;
+
+position: relative;
+left: 70px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.notes {
+  width: 180px;
+  height: 160px;
+
+position: relative;
+left: 700px;
+bottom: 80px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noes {
+  width: 180px;
+  height: 160px;
+
+position: relative;
+left: 700px;
+bottom: -240px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+
+.note-min {
+border: black solid 3px;
+width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 2px;
+ left: -160px;
+ top: 40px;
+}
+.noe-min {
+ width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 5px;
+ left: -160px;
+ top: 320px;
+ border: black solid 3px;
+}
+.notes-min {
+  width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 2px;
+left: 710px;
+   border: black solid 3px;
+   top:0px;
+}
+.noes-min {
+  width: 40px;
+  height: 80px;
+position: relative;
+  border-radius: 2px;
+ left: 710px;
+ top: 320px;
+   border: black solid 3px;
+}
+
+
+.note-minn {
+  width: 5%;
+  height: auto;
+  aspect-ratio: 0.15 / 1;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-left: 2px;
+}
+.front-end,
+.ui-ux {
+  background-color: rgb(31, 31, 31);
+  color: rgb(224, 224, 224);
+  font-size: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  position: relative;
+  bottom: 20px;
+}
+}
+
+
+@media (max-width: 500px) {
+
+.proj-sec {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 80px 30px;
+  overflow: hidden;
+  height: 1000px;
+  position: relative;
+  top: 240px;
+  right: 10px;
+}
+.slides {
+  position: relative;
+  top: -10px;
+}
+.jr {
+position: relative;
+left: 220px;
+}
+.jus {
+position: relative;
+right: 240px;
+top: 0px;
+} 
+ .note {
+  width: 130px;
+  height: 110px;
+
+position: relative;
+left: 90px;
+bottom: 40px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noe {
+  width: 130px;
+  height: 110px;
+
+position: relative;
+left: 90px;
+bottom: -170px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.notes {
+  width: 130px;
+  height: 110px;
+
+position: relative;
+left: 690px;
+bottom: 80px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noes {
+  width: 130px;
+  height: 110px;
+
+position: relative;
+left: 690px;
+bottom: -170px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+
+.note-min {
+border: black solid 3px;
+width: 30px;
+  height: 70px;
+position: relative;
+  border-radius: 2px;
+ left: -80px;
+ top: 0px;
+}
+.noe-min {
+ width: 30px;
+  height: 70px;
+position: relative;
+  border-radius: 5px;
+ left: -80px;
+ top: 210px;
+ border: black solid 3px;
+}
+.notes-min {
+  width: 30px;
+  height: 70px;
+position: relative;
+  border-radius: 2px;
+left: 700px;
+   border: black solid 3px;
+   top: -40px;
+}
+.noes-min {
+  width: 30px;
+  height: 70px;
+position: relative;
+  border-radius: 2px;
+ left: 700px;
+ top: 210px;
+   border: black solid 3px;
+}
+
+
+.note-minn {
+  width: 5%;
+  height: auto;
+  aspect-ratio: 0.15 / 1;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-left: 2px;
+}
+.front-end,
+.ui-ux {
+  background-color: rgb(31, 31, 31);
+  color: rgb(224, 224, 224);
+  font-size: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  position: relative;
+  bottom: 20px;
+}
+}
+
+@media (max-width: 400px) {
+
+.proj-sec {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 80px 30px;
+  overflow: hidden;
+  height: 1000px;
+  position: relative;
+  top: 250px;
+  right: 10px;
+}
+
+.jr {
+position: relative;
+left: 230px;
+}
+.jus {
+position: relative;
+right: 240px;
+top: 0px;
+} 
+ .note {
+  width: 120px;
+  height: 90px;
+
+position: relative;
+left: 90px;
+bottom: 40px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noe {
+  width: 120px;
+  height: 90px;
+
+position: relative;
+left: 90px;
+bottom: -170px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.notes {
+  width: 120px;
+  height: 90px;
+
+position: relative;
+left: 690px;
+bottom: 80px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+.noes {
+  width: 120px;
+  height: 90px;
+
+position: relative;
+left: 690px;
+bottom: -170px;
+  border-radius: 5px;
+  border: black solid 3px;
+}
+
+
+.note-min {
+border: black solid 3px;
+width: 25px;
+  height: 60px;
+position: relative;
+  border-radius: 5px;
+ left: -65px;
+ top: -10px;
+}
+.noe-min {
+ width: 25px;
+  height: 60px;
+position: relative;
+  border-radius: 5px;
+ left: -65px;
+ top: 200px;
+ border: black solid 3px;
+}
+.notes-min {
+  width: 25px;
+  height: 60px;
+position: relative;
+  border-radius: 5px;
+left: 700px;
+   border: black solid 3px;
+   top: -50px;
+}
+.noes-min {
+  width: 25px;
+  height: 60px;
+position: relative;
+  border-radius: 2px;
+ left: 700px;
+ top: 200px;
+   border: black solid 3px;
+}
+
+
+.note-minn {
+  width: 5%;
+  height: auto;
+  aspect-ratio: 0.15 / 1;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-left: 2px;
+}
+.front-end,
+.ui-ux {
+  background-color: rgb(31, 31, 31);
+  color: rgb(224, 224, 224);
+  font-size: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  position: relative;
+  bottom: 20px;
+}
+ */}
+
+

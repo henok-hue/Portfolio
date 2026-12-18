@@ -1,0 +1,277 @@
+/* Main qualification section */
+.qualification {
+  position: relative;
+  bottom: -210px;
+
+  width: 1500px;
+  max-width: 90%;/*The element is allowed to be at most 90% of the width of its parent. if width = 1000 the box can use 90% of thstat*/
+
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: stretch; /*makes the boxes stretch to the same height.*/
+  text-align: center;
+  gap: 20px;
+}
+
+
+/* Both boxes */
+.box {
+  background-color: gray;
+margin: 00px;
+  width: 690px;
+  min-height: 400px;
+
+  padding: 20px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* Main "Qualification" title */
+.my-qualities {
+  text-align: center;
+position: relative;
+  font-size: clamp(28px, 4vw, 45px);
+top: 130px;
+  margin: 0;
+}
+
+
+/* Experience / Certification titles */
+.exp-title,
+.cert-title {
+  text-align: center;
+
+  font-size: clamp(20px, 2vw, 28px);
+
+top: 10px;
+}
+.intro {
+  position: relative;
+  top: 10px;
+}
+
+/* Experience logo + company name */
+.embrass {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  margin-bottom: 20px;
+}
+
+
+/* Guidance logo */
+.ge-img {
+  width: 100px;
+  height: auto;
+
+  display: block;
+
+  object-fit: contain;
+}
+
+
+/* Company name */
+.company-name {
+  text-align: center;
+
+  font-size: clamp(12px, 1.2vw, 16px);
+}
+
+
+/* Experience information */
+h5 {
+  font-size: clamp(19px, 1.2vw, 26px);
+
+  line-height: 1.5;
+
+  margin: 8px 0;
+}
+
+
+/* Certification logo */
+.bn {
+  width: 100px;
+  height: auto;
+
+  display: block;
+
+  margin: 15px auto;
+
+  object-fit: contain;
+}
+
+
+/* Certification information */
+h6 {
+   font-size: clamp(19px, 1.2vw, 26px);
+
+  line-height: 1.5;
+
+  margin: 10px 0;
+}
+
+
+/* Links */
+.cv,
+.dc {
+  text-decoration: none;
+}
+
+
+/* CV link */
+.cv {
+  display: block;
+
+  text-align: center;
+ font-size: clamp(19px, 1.2vw, 26px);
+  margin-top: auto;
+}
+
+
+/* Certification link */
+.link {
+  text-align: center;
+ font-size: clamp(19px, 1vw, 26px);
+  margin: 10px 0;
+}
+@media (max-width: 1200px) {
+
+ .my-qualities {
+  text-align: center;
+
+  font-size: clamp(37px, 4vw, 45px);
+top: 120px;
+  margin: 0;
+  position: relative;
+}
+
+.qualification {
+  position: relative;
+  bottom: -200px;
+
+  width: 1500px;
+  max-width: 90%;/*The element is allowed to be at most 90% of the width of its parent. if width = 1000 the box can use 90% of thstat*/
+
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: stretch; /*makes the boxes stretch to the same height.*/
+  text-align: center;
+  gap: 20px;
+}
+
+
+
+
+}
+
+/* Smaller screens */
+@media (max-width: 650px) {
+
+  .qualification {
+    width: 95%;
+
+    gap: 10px;
+  }
+
+  .box {
+    width: 50%;
+
+    min-height: 350px;
+
+    padding: 12px;
+  }
+
+  .ge-img,
+  .bn {
+    width: 70px;
+  }
+
+  .embrass {
+    flex-direction: column;
+
+    gap: 5px;
+  }
+
+  .company-name {
+    font-size: 11px;
+  }
+
+  h5,
+  h6 {
+    font-size: 11px;
+  }
+  .my-qualities {
+  text-align: center;
+
+  font-size: clamp(18px, 4vw, 28px);
+top: 150px;
+  margin: 0;
+  position: relative;
+}
+
+}
+
+
+/* Very small phones */
+@media (max-width: 400px) {
+
+  .qualification {
+    gap: 6px;
+  }
+
+ .my-qualities {
+  text-align: center;
+
+  font-size: clamp(18px, 4vw, 28px);
+top: 170px;
+  margin: 0;
+  position: relative;
+}
+
+
+
+  .box {
+    padding: 10px;
+    min-height: 320px;
+  }
+
+  .exp-title,
+  .cert-title {
+    font-size: 12px;
+  }
+
+  .ge-img,
+  .bn {
+    width: 55px;
+  }
+
+  h5,
+  h6 {
+    font-size: 10px;
+  }
+
+  .company-name {
+    font-size: 10px;
+  }
+  .intro {
+    font-size: 10px;
+  }
+  .cv {
+   font-size: 7px; 
+  }
+   .link {
+   font-size: 7px; 
+  }
+}
+

@@ -1,0 +1,319 @@
+
+
+.menu {
+  align-items: center;
+    justify-content: center;
+  gap: 10%;
+
+  width: 100%;
+  
+  max-width: 1900px;
+margin: 0 auto;
+  display: flex;
+background-color: black;
+}
+a {
+color: bisque;
+text-decoration: none;
+}
+
+
+.g-info {
+  width: 100%;
+  max-width: 1250px;
+ top: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+position: relative;
+  gap: clamp(80px, 4vw, 60px);
+}
+.profile-container {
+ 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-pic {
+  width: clamp(200px, 12vw, 10px);/*width: clamp(MINIMUM, PREFERRED, MAXIMUM);
+  *32vw → normally try to make it 32% of the viewport width. So if the screen is 1000px wide:
+32vw = 320px */
+border-radius: 30% 50%;
+   height: auto; /*So the image keeps its original aspect ratio*/
+  display: block; 
+  object-fit: contain; /*"Fit the entire image inside the box without cutting any part of it off."*/
+
+}
+
+.IG-logo {
+  width: clamp(52px, 3vw, 40px);
+  height: auto;
+  display: block;
+position: relative;
+top: 20px;
+  transition: transform 0.2s ease;
+}
+
+.IG-logo:hover {
+  transform: scale(1.15);
+}
+.Git-logo {
+  width: clamp(52px, 3vw, 40px);
+  height: auto;
+  display: block;
+
+  transition: transform 0.2s ease;
+}
+
+.Git-logo:hover {
+  transform: scale(1.15);
+}
+.Link-logo {
+  width: clamp(52px, 3vw, 40px);
+  height: auto;
+  display: block;
+  position: relative;
+  top: 10px;
+
+  transition: transform 0.2s ease;
+}
+
+.Link-logo:hover {
+  transform: scale(1.15);
+}
+.hero-text {
+  flex: 1 1 auto; /*flex-grow: 1The text is allowed to grow and take up available extra space.
+  2. flex-shrink: 1If there isn't enough space, the text is allowed to shrink. 3. flex-basis: auto Start with the element's
+   normal size/content size before flexbox distributes the space.*/
+  min-width: 0;
+  max-width: 600px;
+}
+
+header {
+  margin: 0;
+  font-size: clamp(38px, 7vw, 100px);
+  line-height: 0.9;
+}
+
+.hero-text h1 {
+  margin: clamp(15px, 2vw, 25px) 0;
+  font-size: clamp(18px, 2.7vw, 40px);
+  line-height: 1.1;
+}
+
+.hero-text h4 {
+  margin: 0;
+  max-width: 600px;
+  font-size: clamp(14px, 1.3vw, 18px);
+  line-height: 1.5;
+}
+
+/* =========================
+BUTTON
+========================= */
+
+.say {
+  margin-top: clamp(20px, 3vw, 50px);/**/
+  padding: clamp(10px, 1vw, 15px) clamp(16px, 2vw, 25px); /*Padding creates space between the content and the element's border.*/
+
+  font-family: inherit;
+  font-size: clamp(14px, 1.2vw, 16px);
+
+  color: white;
+  background: #222;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.say:hover {
+  transform: scale(1.05);
+  background: #444;
+}
+
+/* =========================
+PROFILE IMAGE
+========================= */
+
+.profile-container {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-pic {
+  width: clamp(140px, 22vw, 260px);
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+@media (max-width : 700px) {
+
+  .Git-logo {
+  width: clamp(42px, 3vw, 40px);
+  height: auto;
+  display: block;
+
+  transition: transform 0.2s ease;
+}
+ .IG-logo {
+  width: clamp(42px, 3vw, 40px);
+  height: auto;
+  display: block;
+
+  transition: transform 0.2s ease;
+}
+ .Link-logo {
+  width: clamp(42px, 3vw, 40px);
+  height: auto;
+  display: block;
+
+  transition: transform 0.2s ease;
+}
+  .say {
+  margin-top: clamp(20px, 3vw, 50px);/**/
+  padding: clamp(10px, 1vw, 15px) clamp(10px, 2vw, 25px); /*Padding creates space between the content and the element's border.*/
+
+  font-family: inherit;
+  font-size: clamp(6px, 1.2vw, 16px);
+
+  color: white;
+  background: #222;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+bottom: 10px;
+position: relative;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+header {
+  position: relative;
+  font-size: 30px;
+}
+}
+
+@media (max-width : 500px) {
+  header {
+  position: relative;
+  font-size: 30px;
+}
+
+.menu {
+  align-items: center;
+    justify-content: center;
+  gap: 9%;
+
+  width: 100%;
+  
+  max-width: 700px;
+margin: 0 auto;
+  display: flex;
+background-color: black;
+}
+a {
+color: bisque;
+text-decoration: none;
+font-size: 8px;
+
+}
+
+
+.g-info {
+  width: 100%;
+  max-width: 550px;
+ top: 90px;
+  display: flex;
+ 
+  
+position: relative;
+  gap: clamp(20px, 4vw, 60px);
+}
+.profile-container {
+ 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-pic {
+  width: clamp(80px, 12vw, 10px);/*width: clamp(MINIMUM, PREFERRED, MAXIMUM);
+  *32vw → normally try to make it 32% of the viewport width. So if the screen is 1000px wide:
+32vw = 320px */
+border-radius: 30% 50%;
+   height: auto; /*So the image keeps its original aspect ratio*/
+  display: block; 
+  object-fit: contain; /*"Fit the entire image inside the box without cutting any part of it off."*/
+  margin: 0;
+}
+
+.Git-logo {
+  width: clamp(22px, 3vw, 40px);
+  height: auto;
+  display: block;
+gap: 70%;
+  transition: transform 0.2s ease;
+  position: relative;
+}
+.Link-logo {
+  width: clamp(22px, 3vw, 40px);
+  height: auto;
+  display: block;
+gap: 70%;
+  transition: transform 0.2s ease;
+  position: relative;
+}
+.IG-logo {
+  width: clamp(22px, 3vw, 40px);
+  height: auto;
+  display: block;
+gap: 70%;
+  transition: transform 0.2s ease;
+  position: relative;
+}
+.social-links {
+  position: relative;
+  gap: 100px;
+  display: block;
+}
+
+.logo:hover {
+  transform: scale(1.15);
+}
+.hero-text h1 {
+  margin: clamp(15px, 2vw, 25px) 0;
+  font-size: clamp(4px, 2.7vw, 30px);
+  line-height: 1.1;
+}
+
+.hero-text h4 {
+  margin: 0;
+  max-width: 600px;
+  font-size: clamp(10px, 1.3vw, 18px);
+  line-height: 1.5;
+}
+.hero-text {
+  flex: 1 1 auto; /*flex-grow: 1The text is allowed to grow and take up available extra space.
+  2. flex-shrink: 1If there isn't enough space, the text is allowed to shrink. 3. flex-basis: auto Start with the element's
+   normal size/content size before flexbox distributes the space.*/
+  min-width: 50px;
+  max-width: 600px;
+}
+
+header {
+  margin: 0;
+  font-size: clamp(28px, 7vw, 100px);
+  line-height: 0.9;
+}
+
+}
+
+

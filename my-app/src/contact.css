@@ -1,0 +1,241 @@
+* {
+  box-sizing: border-box;
+}
+
+.con-section {
+  width: 100%;
+  min-height: 100vh;
+  padding: 60px 30px;
+  overflow-x: hidden;
+}
+
+.con-title {
+  font-size: clamp(45px, 6vw, 70px);
+  text-align: center;
+  margin: 40px 0 80px;
+}
+
+.contact {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.talk {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: clamp(40px, 7vw, 100px);
+}
+
+/* LEFT SIDE */
+
+.email,
+.whatsapp {
+  list-style: none;
+  border: 1px solid gray;
+  width: 380px;
+  height: 150px;
+  padding: 20px;
+  margin: 0;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.email-img,
+.whatsup-img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 5px;
+}
+
+.email-title,
+.whatsapp-title {
+  font-size: 18px;
+  font-weight: normal;
+  font-family: FreeMono, monospace;
+  margin-bottom: 8px;
+}
+
+.user-name,
+.phone-number {
+  color: gray;
+  font-size: 10px;
+  margin-bottom: 8px;
+}
+
+.write-me {
+  margin-top: 5px;
+}
+
+.write-me a {
+  cursor: pointer;
+}
+
+/* Make the two cards stay together */
+.email,
+.whatsapp {
+  display: block;
+}
+
+.email {
+  margin-bottom: 30px;
+}
+
+/* FORM */
+
+form {
+  width: 360px;
+}
+
+.write {
+  width: 100%;
+}
+
+.input-name,
+.input-email,
+.input-message {
+  width: 100%;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid gray;
+  font-family: inherit;
+}
+
+.input-name,
+.input-email {
+  height: 50px;
+}
+
+.input-message {
+  height: 150px;
+  resize: vertical;
+}
+
+.send-message {
+  display: block;
+  margin: 25px auto 0;
+  background-color: rgb(31, 31, 31);
+  color: rgb(224, 224, 224);
+  font-size: 15px;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 950px) {
+
+  .talk {
+    gap: 40px;
+  }
+
+  .email,
+  .whatsapp {
+    width: clamp(280px, 35vw, 380px);
+  }
+
+  form {
+    width: clamp(280px, 35vw, 360px);
+  }
+}
+
+
+/* =========================
+   SMALL TABLET
+========================= */
+
+@media (max-width: 750px) {
+
+  .con-section {
+    padding: 40px 20px;
+  }
+
+  .con-title {
+    margin-bottom: 50px;
+  }
+
+  .talk {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .email,
+  .whatsapp {
+    width: min(380px, 90vw);
+  }
+
+  form {
+    width: min(380px, 90vw);
+  }
+}
+
+
+/* =========================
+   PHONE
+========================= */
+
+@media (max-width: 450px) {
+
+  .con-section {
+    padding: 30px 15px;
+  }
+
+  .con-title {
+    font-size: clamp(40px, 13vw, 55px);
+    margin-bottom: 40px;
+  }
+
+  .email,
+  .whatsapp {
+    width: 100%;
+    max-width: 350px;
+    height: 145px;
+    padding: 15px;
+  }
+
+  .email-img,
+  .whatsup-img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .email-title,
+  .whatsapp-title {
+    font-size: 16px;
+  }
+
+  .user-name,
+  .phone-number {
+    font-size: 9px;
+  }
+
+  form {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .input-name,
+  .input-email {
+    height: 45px;
+  }
+
+  .input-message {
+    height: 130px;
+  }
+
+  .send-message {
+    font-size: 14px;
+    padding: 13px 18px;
+  }
+}
